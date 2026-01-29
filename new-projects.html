@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Developments | Onyx Realty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        onyx: {
+                            black: '#050505',
+                            charcoal: '#121212',
+                            card: '#1e1e1e',
+                            gold: '#d4af37',
+                            goldlight: '#f3e5ab',
+                            silver: '#a1a1aa'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Lato"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-onyx-black text-gray-300 font-sans antialiased">
+
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-500 bg-onyx-black/90 backdrop-blur-md border-b border-white/5 py-4">
+        <div class="max-w-[1400px] mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 group">
+                <div class="w-10 h-10 border border-onyx-gold flex items-center justify-center rotate-45 group-hover:bg-onyx-gold group-hover:text-black transition duration-500">
+                    <span class="-rotate-45 font-serif font-bold text-xl text-onyx-gold group-hover:text-black">O</span>
+                </div>
+                <div class="ml-2">
+                    <h2 class="font-serif text-2xl font-bold text-white tracking-widest leading-none">ONYX</h2>
+                    <p class="text-[9px] text-onyx-gold uppercase tracking-[0.4em]">Realty</p>
+                </div>
+            </a>
+            <ul class="hidden xl:flex items-center gap-10 font-sans text-xs font-bold uppercase tracking-widest text-white">
+                <li><a href="index.html" class="hover:text-onyx-gold transition">Home</a></li>
+                <li><a href="properties.html" class="hover:text-onyx-gold transition">Buy</a></li>
+                <li><a href="new-projects.html" class="text-onyx-gold border-b border-onyx-gold pb-1">New Projects</a></li>
+                <li><a href="sell-land.html" class="hover:text-onyx-gold transition">Sell</a></li>
+                <li><a href="interior-studio.html" class="hover:text-onyx-gold transition">Interior</a></li>
+                <li><a href="contact.html" class="hover:text-onyx-gold transition">Contact</a></li>
+            </ul>
+            <div class="flex items-center gap-4">
+                <a href="contact.html" class="text-xs font-bold uppercase tracking-widest text-gray-400 hover:text-white transition">Brochure Request</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative pt-40 pb-20 px-6 bg-onyx-black overflow-hidden border-b border-white/5">
+        <div class="absolute right-0 top-0 w-1/2 h-full bg-gradient-to-l from-onyx-charcoal to-transparent -z-0"></div>
+        <div class="max-w-[1400px] mx-auto relative z-10">
+            <p class="text-onyx-gold text-xs font-bold uppercase tracking-[0.4em] mb-4 reveal">Future Landmarks</p>
+            <h1 class="font-serif text-5xl md:text-7xl text-white mb-8 leading-tight reveal" style="transition-delay: 100ms;">
+                Defining the <br> Skyline of Tomorrow.
+            </h1>
+            <p class="text-gray-400 max-w-xl text-lg font-light leading-relaxed mb-12 reveal" style="transition-delay: 200ms;">
+                Exclusive pre-launch access to Dhaka's most anticipated residential and commercial developments.
+            </p>
+            
+            <div class="flex flex-wrap gap-4 reveal" style="transition-delay: 300ms;">
+                <button class="bg-white text-black px-8 py-3 font-bold uppercase tracking-widest text-xs hover:bg-onyx-gold transition">All Projects</button>
+                <button class="border border-white/20 text-white px-8 py-3 font-bold uppercase tracking-widest text-xs hover:border-onyx-gold hover:text-onyx-gold transition">Upcoming</button>
+                <button class="border border-white/20 text-white px-8 py-3 font-bold uppercase tracking-widest text-xs hover:border-onyx-gold hover:text-onyx-gold transition">Completed</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-24 px-6 bg-onyx-charcoal">
+        <div class="max-w-[1400px] mx-auto grid lg:grid-cols-2 gap-16 items-center">
+            <div class="relative h-[600px] w-full overflow-hidden group">
+                <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=800" class="w-full h-full object-cover transition duration-1000 group-hover:scale-110 grayscale group-hover:grayscale-0">
+                <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition"></div>
+            </div>
+            <div class="reveal">
+                <span class="bg-onyx-gold text-black px-4 py-1 text-xs font-bold uppercase tracking-widest mb-6 inline-block">Launching Soon</span>
+                <h2 class="font-serif text-4xl md:text-5xl text-white mb-6">The Onyx Crown</h2>
+                <p class="text-gray-400 leading-relaxed mb-8 font-light">
+                    A 40-story vertical city in the heart of Tejgaon. Featuring sky gardens on every 5th floor, a helipad, and private elevator access for penthouse suites. Designed by internationally acclaimed architects.
+                </p>
+                <div class="grid grid-cols-2 gap-8 mb-10 border-t border-white/10 pt-8">
+                    <div>
+                        <p class="font-serif text-3xl text-onyx-gold">2028</p>
+                        <p class="text-xs text-gray-500 uppercase tracking-widest">Completion</p>
+                    </div>
+                    <div>
+                        <p class="font-serif text-3xl text-onyx-gold">60%</p>
+                        <p class="text-xs text-gray-500 uppercase tracking-widest">Open Space</p>
+                    </div>
+                </div>
+                <div class="flex gap-6">
+                    <a href="contact.html" class="bg-transparent border border-white text-white px-8 py-3 font-bold uppercase tracking-widest text-xs hover:bg-white hover:text-black transition">Download Brochure</a>
+                    <a href="contact.html" class="text-onyx-gold text-xs font-bold uppercase tracking-widest self-center hover:text-white transition">Register Interest <i class="fa-solid fa-arrow-right ml-2"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-onyx-black">
+        <div class="max-w-[1400px] mx-auto">
+            <h2 class="font-serif text-3xl text-white mb-16 text-center reveal">Current Portfolio</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="group reveal">
+                    <div class="relative h-[400px] overflow-hidden mb-6 border border-white/5">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=800" class="w-full h-full object-cover transition duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100">
+                        <div class="absolute top-4 right-4 bg-black/80 px-4 py-2 text-xs font-bold uppercase tracking-widest text-white border border-white/20">Under Construction</div>
+                    </div>
+                    <h3 class="font-serif text-2xl text-white mb-2 group-hover:text-onyx-gold transition">Azure Waters</h3>
+                    <p class="text-gray-500 text-sm uppercase tracking-widest mb-4">Bashundhara R/A • Residential</p>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6 line-clamp-2">Luxury lakefront apartments with private terraces. 80% structure complete.</p>
+                    <a href="contact.html" class="text-xs font-bold uppercase tracking-widest text-white border-b border-onyx-gold pb-1 hover:text-onyx-gold transition">View Details</a>
+                </div>
+
+                <div class="group reveal" style="transition-delay: 100ms;">
+                    <div class="relative h-[400px] overflow-hidden mb-6 border border-white/5">
+                        <img src="https://images.unsplash.com/photo-1574362848149-11496d93a7c7?q=80&w=800" class="w-full h-full object-cover transition duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100">
+                        <div class="absolute top-4 right-4 bg-onyx-gold px-4 py-2 text-xs font-bold uppercase tracking-widest text-black">Ready</div>
+                    </div>
+                    <h3 class="font-serif text-2xl text-white mb-2 group-hover:text-onyx-gold transition">The Golden Mile</h3>
+                    <p class="text-gray-500 text-sm uppercase tracking-widest mb-4">Gulshan Avenue • Commercial</p>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6 line-clamp-2">Grade A office spaces with LEED Gold certification. Ready for fit-out.</p>
+                    <a href="contact.html" class="text-xs font-bold uppercase tracking-widest text-white border-b border-onyx-gold pb-1 hover:text-onyx-gold transition">View Details</a>
+                </div>
+
+                <div class="group reveal">
+                    <div class="relative h-[400px] overflow-hidden mb-6 border border-white/5">
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=800" class="w-full h-full object-cover transition duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100">
+                        <div class="absolute top-4 right-4 bg-black/80 px-4 py-2 text-xs font-bold uppercase tracking-widest text-white border border-white/20">Booking Open</div>
+                    </div>
+                    <h3 class="font-serif text-2xl text-white mb-2 group-hover:text-onyx-gold transition">Serenity Heights</h3>
+                    <p class="text-gray-500 text-sm uppercase tracking-widest mb-4">Uttara Sec 4 • Residential</p>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6 line-clamp-2">Boutique apartments designed for privacy and comfort. Located near the park.</p>
+                    <a href="contact.html" class="text-xs font-bold uppercase tracking-widest text-white border-b border-onyx-gold pb-1 hover:text-onyx-gold transition">View Details</a>
+                </div>
+
+                <div class="group reveal" style="transition-delay: 100ms;">
+                    <div class="relative h-[400px] overflow-hidden mb-6 border border-white/5">
+                        <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?q=80&w=800" class="w-full h-full object-cover transition duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100">
+                        <div class="absolute top-4 right-4 bg-black/80 px-4 py-2 text-xs font-bold uppercase tracking-widest text-white border border-white/20">Sold Out</div>
+                    </div>
+                    <h3 class="font-serif text-2xl text-white mb-2 group-hover:text-onyx-gold transition">Banani Loft</h3>
+                    <p class="text-gray-500 text-sm uppercase tracking-widest mb-4">Banani 11 • Mixed Use</p>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6 line-clamp-2">Iconic architecture blending retail and residential spaces.</p>
+                    <a href="contact.html" class="text-xs font-bold uppercase tracking-widest text-white border-b border-onyx-gold pb-1 hover:text-onyx-gold transition">View Details</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-onyx-charcoal border-y border-white/5 text-center">
+        <p class="text-onyx-gold text-xs font-bold uppercase tracking-[0.3em] mb-12 reveal">Signature Features</p>
+        <div class="max-w-[1400px] mx-auto grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div class="group reveal">
+                <div class="w-20 h-20 border border-white/20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:border-onyx-gold group-hover:bg-onyx-gold group-hover:text-black transition duration-500">
+                    <i class="fa-solid fa-water-ladder text-2xl"></i>
+                </div>
+                <h4 class="font-serif text-lg text-white mb-2">Infinity Pools</h4>
+                <p class="text-xs text-gray-500">Rooftop oasis with city views.</p>
+            </div>
+            <div class="group reveal" style="transition-delay: 100ms;">
+                <div class="w-20 h-20 border border-white/20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:border-onyx-gold group-hover:bg-onyx-gold group-hover:text-black transition duration-500">
+                    <i class="fa-solid fa-leaf text-2xl"></i>
+                </div>
+                <h4 class="font-serif text-lg text-white mb-2">Eco Design</h4>
+                <p class="text-xs text-gray-500">Solar power & rainwater harvesting.</p>
+            </div>
+            <div class="group reveal" style="transition-delay: 200ms;">
+                <div class="w-20 h-20 border border-white/20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:border-onyx-gold group-hover:bg-onyx-gold group-hover:text-black transition duration-500">
+                    <i class="fa-solid fa-house-signal text-2xl"></i>
+                </div>
+                <h4 class="font-serif text-lg text-white mb-2">Smart Living</h4>
+                <p class="text-xs text-gray-500">Automated lighting & climate.</p>
+            </div>
+            <div class="group reveal" style="transition-delay: 300ms;">
+                <div class="w-20 h-20 border border-white/20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:border-onyx-gold group-hover:bg-onyx-gold group-hover:text-black transition duration-500">
+                    <i class="fa-solid fa-shield-halved text-2xl"></i>
+                </div>
+                <h4 class="font-serif text-lg text-white mb-2">Secure</h4>
+                <p class="text-xs text-gray-500">Biometric access & 24/7 guard.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-onyx-black">
+        <div class="max-w-[1200px] mx-auto grid lg:grid-cols-2 gap-16 items-center">
+            <div class="order-2 lg:order-1 reveal">
+                <h2 class="font-serif text-3xl text-white mb-6">Transparency in Progress</h2>
+                <p class="text-gray-400 mb-8 font-light">
+                    We provide monthly video updates to all investors. Track the construction milestones from excavation to finishing directly from your client portal.
+                </p>
+                <div class="space-y-6">
+                    <div>
+                        <div class="flex justify-between text-xs font-bold text-white uppercase tracking-widest mb-2">
+                            <span>The Onyx Crown</span>
+                            <span class="text-onyx-gold">35% Complete</span>
+                        </div>
+                        <div class="w-full bg-white/10 h-1">
+                            <div class="bg-onyx-gold h-1 w-[35%]"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-xs font-bold text-white uppercase tracking-widest mb-2">
+                            <span>Azure Waters</span>
+                            <span class="text-onyx-gold">82% Complete</span>
+                        </div>
+                        <div class="w-full bg-white/10 h-1">
+                            <div class="bg-onyx-gold h-1 w-[82%]"></div>
+                        </div>
+                    </div>
+                </div>
+                <a href="#" class="inline-block mt-8 text-xs font-bold text-onyx-gold uppercase tracking-widest border-b border-onyx-gold pb-1 hover:text-white transition">Login to Portal</a>
+            </div>
+            <div class="order-1 lg:order-2 relative reveal">
+                <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=800" class="w-full grayscale hover:grayscale-0 transition duration-700">
+                <div class="absolute -bottom-6 -left-6 bg-onyx-card border border-white/10 p-6 shadow-xl max-w-xs">
+                    <p class="text-xs text-gray-500 uppercase tracking-widest mb-2">Latest Milestone</p>
+                    <p class="font-serif text-xl text-white">15th Floor Slab Casting Completed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-onyx-charcoal border-t border-white/5">
+        <div class="max-w-[800px] mx-auto text-center reveal">
+            <h2 class="font-serif text-3xl text-white mb-4">Secure Your Unit</h2>
+            <p class="text-gray-400 mb-10">Register now to receive floor plans and pricing for our upcoming launches.</p>
+            
+            <form class="space-y-4 text-left bg-onyx-black p-8 border border-white/10">
+                <div class="grid md:grid-cols-2 gap-4">
+                    <input type="text" placeholder="NAME" class="w-full bg-onyx-charcoal border border-white/10 p-4 text-white text-xs font-bold uppercase tracking-widest focus:border-onyx-gold outline-none">
+                    <input type="text" placeholder="PHONE" class="w-full bg-onyx-charcoal border border-white/10 p-4 text-white text-xs font-bold uppercase tracking-widest focus:border-onyx-gold outline-none">
+                </div>
+                <input type="email" placeholder="EMAIL ADDRESS" class="w-full bg-onyx-charcoal border border-white/10 p-4 text-white text-xs font-bold uppercase tracking-widest focus:border-onyx-gold outline-none">
+                <select class="w-full bg-onyx-charcoal border border-white/10 p-4 text-white text-xs font-bold uppercase tracking-widest focus:border-onyx-gold outline-none cursor-pointer">
+                    <option>Select Project Interest</option>
+                    <option>The Onyx Crown</option>
+                    <option>Azure Waters</option>
+                    <option>Serenity Heights</option>
+                </select>
+                <button class="w-full bg-onyx-gold text-black py-4 font-bold uppercase tracking-widest text-xs hover:bg-white transition">Submit Request</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-black text-white pt-24 pb-12 border-t border-white/10">
+        <div class="max-w-[1400px] mx-auto px-6 grid md:grid-cols-4 gap-12 mb-16">
+            <div>
+                <a href="#" class="flex items-center gap-2 mb-6">
+                    <div class="w-8 h-8 border border-onyx-gold flex items-center justify-center rotate-45">
+                        <span class="-rotate-45 font-serif font-bold text-onyx-gold">O</span>
+                    </div>
+                    <span class="font-serif text-2xl font-bold tracking-widest">ONYX</span>
+                </a>
+                <p class="text-gray-500 text-sm leading-relaxed mb-6">
+                    Setting the gold standard for real estate in Bangladesh. We deal in properties that define status and legacy.
+                </p>
+            </div>
+            <div>
+                <h4 class="font-serif text-lg mb-6 text-onyx-gold">Navigate</h4>
+                <ul class="space-y-3 text-sm text-gray-500">
+                    <li><a href="properties.html" class="hover:text-white transition">Buy Property</a></li>
+                    <li><a href="sell-land.html" class="hover:text-white transition">Sell Property</a></li>
+                    <li><a href="new-projects.html" class="text-white transition">New Projects</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-serif text-lg mb-6 text-onyx-gold">Legal</h4>
+                <ul class="space-y-3 text-sm text-gray-500">
+                    <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-white transition">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-serif text-lg mb-6 text-onyx-gold">Contact</h4>
+                <ul class="space-y-4 text-sm text-gray-500">
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-location-dot mt-1 text-onyx-gold"></i> Gulshan 1, Dhaka-1212</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-phone text-onyx-gold"></i> +880 1711-000-000</li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-white/5 pt-8 text-center text-xs text-gray-600 uppercase tracking-widest">
+            © 2026 Onyx Realty. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+
+</body>
+</html>

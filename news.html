@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market News | Onyx Realty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        onyx: {
+                            black: '#050505',
+                            charcoal: '#121212',
+                            card: '#1e1e1e',
+                            gold: '#d4af37',
+                            goldlight: '#f3e5ab',
+                            silver: '#a1a1aa'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Lato"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Marquee Ticker */
+        .ticker-wrap {
+            width: 100%;
+            overflow: hidden;
+            white-space: nowrap;
+            box-sizing: border-box;
+        }
+        .ticker {
+            display: inline-block;
+            padding-left: 100%;
+            animation: ticker 30s linear infinite;
+        }
+        @keyframes ticker {
+            0% { transform: translate3d(0, 0, 0); }
+            100% { transform: translate3d(-100%, 0, 0); }
+        }
+    </style>
+</head>
+<body class="bg-onyx-black text-gray-300 font-sans antialiased">
+
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-500 bg-onyx-black/90 backdrop-blur-md border-b border-white/5 py-4">
+        <div class="max-w-[1400px] mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 group">
+                <div class="w-10 h-10 border border-onyx-gold flex items-center justify-center rotate-45 group-hover:bg-onyx-gold group-hover:text-black transition duration-500">
+                    <span class="-rotate-45 font-serif font-bold text-xl text-onyx-gold group-hover:text-black">O</span>
+                </div>
+                <div class="ml-2">
+                    <h2 class="font-serif text-2xl font-bold text-white tracking-widest leading-none">ONYX</h2>
+                    <p class="text-[9px] text-onyx-gold uppercase tracking-[0.4em]">Realty</p>
+                </div>
+            </a>
+            <ul class="hidden xl:flex items-center gap-10 font-sans text-xs font-bold uppercase tracking-widest text-white">
+                <li><a href="index.html" class="hover:text-onyx-gold transition">Home</a></li>
+                <li><a href="properties.html" class="hover:text-onyx-gold transition">Buy</a></li>
+                <li><a href="new-projects.html" class="hover:text-onyx-gold transition">New Projects</a></li>
+                <li><a href="sell-land.html" class="hover:text-onyx-gold transition">Sell</a></li>
+                <li><a href="interior-studio.html" class="hover:text-onyx-gold transition">Interior</a></li>
+                <li><a href="news.html" class="text-onyx-gold border-b border-onyx-gold pb-1">News</a></li>
+                <li><a href="contact.html" class="hover:text-onyx-gold transition">Contact</a></li>
+            </ul>
+            <div class="flex items-center gap-4">
+                <a href="#" class="text-white hover:text-onyx-gold"><i class="fa-solid fa-magnifying-glass"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="pt-24 pb-2 bg-onyx-charcoal border-b border-white/5 text-xs font-bold uppercase tracking-widest text-gray-400">
+        <div class="ticker-wrap">
+            <div class="ticker">
+                <span class="mr-12">Gulshan Avg Price: <span class="text-green-500">▲ 2.4%</span></span>
+                <span class="mr-12">Banani Commercial: <span class="text-green-500">▲ 1.8%</span></span>
+                <span class="mr-12">Bashundhara Land: <span class="text-green-500">▲ 5.2%</span></span>
+                <span class="mr-12">Uttara Apts: <span class="text-red-500">▼ 0.5%</span></span>
+                <span class="mr-12">Construction Materials: <span class="text-gray-200">Stable</span></span>
+                <span class="mr-12">New Metro Policy Announced</span>
+                <span class="mr-12 text-onyx-gold"> | </span>
+                <span class="mr-12">Gulshan Avg Price: <span class="text-green-500">▲ 2.4%</span></span>
+                <span class="mr-12">Banani Commercial: <span class="text-green-500">▲ 1.8%</span></span>
+            </div>
+        </div>
+    </div>
+
+    <header class="relative h-[500px] w-full group overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2000" class="w-full h-full object-cover transition duration-1000 group-hover:scale-105 opacity-60">
+        <div class="absolute inset-0 bg-gradient-to-t from-onyx-black via-black/50 to-transparent"></div>
+        <div class="absolute bottom-0 left-0 p-8 md:p-16 max-w-4xl">
+            <span class="bg-onyx-gold text-black px-3 py-1 text-[10px] font-bold uppercase tracking-widest mb-4 inline-block">Market Analysis</span>
+            <h1 class="font-serif text-4xl md:text-6xl text-white mb-6 leading-tight group-hover:text-onyx-gold transition duration-300 cursor-pointer">
+                The Rise of Vertical Living: Is Dhaka Ready for 50-Story Towers?
+            </h1>
+            <p class="text-gray-300 text-lg mb-6 line-clamp-2">
+                As land scarcity hits peak levels in the capital, developers like Shanta and Concord are looking upwards. We analyze the structural and economic feasibility.
+            </p>
+            <div class="flex items-center gap-4 text-xs text-gray-400 uppercase tracking-widest">
+                <span>By A. Rahman</span>
+                <span>•</span>
+                <span>Oct 28, 2026</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="max-w-[1400px] mx-auto px-6 py-16 grid lg:grid-cols-3 gap-12">
+        
+        <main class="lg:col-span-2">
+            
+            <div class="flex gap-6 border-b border-white/10 pb-4 mb-10 text-xs font-bold uppercase tracking-widest text-gray-500">
+                <button class="text-white border-b-2 border-onyx-gold pb-4" onclick="filterNews('all')">All Stories</button>
+                <button class="hover:text-white transition pb-4" onclick="filterNews('policy')">Policy & Tax</button>
+                <button class="hover:text-white transition pb-4" onclick="filterNews('market')">Market Trends</button>
+                <button class="hover:text-white transition pb-4" onclick="filterNews('design')">Design</button>
+            </div>
+
+            <div class="space-y-12">
+                <article class="flex flex-col md:flex-row gap-8 group news-item" data-category="policy">
+                    <div class="md:w-1/3 h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=600" class="w-full h-full object-cover transition duration-700 group-hover:scale-110 grayscale group-hover:grayscale-0">
+                    </div>
+                    <div class="md:w-2/3 flex flex-col justify-center">
+                        <span class="text-onyx-gold text-[10px] font-bold uppercase tracking-widest mb-2">Policy</span>
+                        <h3 class="font-serif text-2xl text-white mb-3 group-hover:text-onyx-gold transition cursor-pointer">New DAP Regulations: Impact on FAR in Residential Zones</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed mb-4 line-clamp-2">The latest Detailed Area Plan (DAP) from RAJUK introduces stricter height restrictions for plots under 5 Katha. Here is what landowners need to know.</p>
+                        <a href="#" class="text-xs text-white uppercase tracking-widest border-b border-white/20 pb-1 self-start hover:border-onyx-gold transition">Read Article</a>
+                    </div>
+                </article>
+
+                <article class="flex flex-col md:flex-row gap-8 group news-item" data-category="market">
+                    <div class="md:w-1/3 h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=600" class="w-full h-full object-cover transition duration-700 group-hover:scale-110 grayscale group-hover:grayscale-0">
+                    </div>
+                    <div class="md:w-2/3 flex flex-col justify-center">
+                        <span class="text-onyx-gold text-[10px] font-bold uppercase tracking-widest mb-2">Market</span>
+                        <h3 class="font-serif text-2xl text-white mb-3 group-hover:text-onyx-gold transition cursor-pointer">Why Purbachal Prices Spiked 15% This Quarter</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed mb-4 line-clamp-2">With the expressway fully operational and the new commercial zone tenders opening, investors are flocking back to Purbachal.</p>
+                        <a href="#" class="text-xs text-white uppercase tracking-widest border-b border-white/20 pb-1 self-start hover:border-onyx-gold transition">Read Article</a>
+                    </div>
+                </article>
+
+                <article class="flex flex-col md:flex-row gap-8 group news-item" data-category="design">
+                    <div class="md:w-1/3 h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=600" class="w-full h-full object-cover transition duration-700 group-hover:scale-110 grayscale group-hover:grayscale-0">
+                    </div>
+                    <div class="md:w-2/3 flex flex-col justify-center">
+                        <span class="text-onyx-gold text-[10px] font-bold uppercase tracking-widest mb-2">Design</span>
+                        <h3 class="font-serif text-2xl text-white mb-3 group-hover:text-onyx-gold transition cursor-pointer">The Return of Brutalism in Dhaka Architecture</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed mb-4 line-clamp-2">Exposed concrete and raw brick facades are making a comeback in luxury villas, paying homage to Louis Kahn.</p>
+                        <a href="#" class="text-xs text-white uppercase tracking-widest border-b border-white/20 pb-1 self-start hover:border-onyx-gold transition">Read Article</a>
+                    </div>
+                </article>
+
+                <article class="flex flex-col md:flex-row gap-8 group news-item" data-category="policy">
+                    <div class="md:w-1/3 h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=600" class="w-full h-full object-cover transition duration-700 group-hover:scale-110 grayscale group-hover:grayscale-0">
+                    </div>
+                    <div class="md:w-2/3 flex flex-col justify-center">
+                        <span class="text-onyx-gold text-[10px] font-bold uppercase tracking-widest mb-2">Policy</span>
+                        <h3 class="font-serif text-2xl text-white mb-3 group-hover:text-onyx-gold transition cursor-pointer">Home Loan Interest Rates: 2026 Forecast</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed mb-4 line-clamp-2">Bangladesh Bank's new monetary policy might affect liquidity. What does this mean for mortgage seekers?</p>
+                        <a href="#" class="text-xs text-white uppercase tracking-widest border-b border-white/20 pb-1 self-start hover:border-onyx-gold transition">Read Article</a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="mt-16 flex gap-2">
+                <button class="w-10 h-10 border border-onyx-gold text-onyx-gold flex items-center justify-center font-bold">1</button>
+                <button class="w-10 h-10 border border-white/10 text-gray-500 flex items-center justify-center hover:border-white hover:text-white transition">2</button>
+                <button class="w-10 h-10 border border-white/10 text-gray-500 flex items-center justify-center hover:border-white hover:text-white transition">Next</button>
+            </div>
+
+        </main>
+
+        <aside class="lg:col-span-1 space-y-12 h-fit lg:sticky lg:top-28">
+            
+            <div class="bg-onyx-charcoal p-8 border border-white/5">
+                <h4 class="font-serif text-lg text-white mb-6 border-l-2 border-onyx-gold pl-3">Most Read</h4>
+                <ol class="space-y-6 list-decimal list-inside text-onyx-gold font-serif text-xl">
+                    <li class="group cursor-pointer">
+                        <span class="text-white text-base font-sans group-hover:text-onyx-gold transition">Top 10 Gated Communities in Dhaka</span>
+                    </li>
+                    <li class="group cursor-pointer">
+                        <span class="text-white text-base font-sans group-hover:text-onyx-gold transition">Registration Cost Calculator 2026</span>
+                    </li>
+                    <li class="group cursor-pointer">
+                        <span class="text-white text-base font-sans group-hover:text-onyx-gold transition">Guide to Buying Land in Jolshiri</span>
+                    </li>
+                    <li class="group cursor-pointer">
+                        <span class="text-white text-base font-sans group-hover:text-onyx-gold transition">Interior Design Costs Per Sq Ft</span>
+                    </li>
+                </ol>
+            </div>
+
+            <div class="bg-onyx-gold text-black p-8 text-center">
+                <h4 class="font-serif text-2xl font-bold mb-2">The Onyx Brief</h4>
+                <p class="text-xs font-bold uppercase tracking-widest mb-6 opacity-80">Weekly Market Intelligence</p>
+                <input type="email" placeholder="Email Address" class="w-full bg-white/20 border-none placeholder-black/60 text-black px-4 py-3 mb-3 focus:bg-white focus:ring-0 transition">
+                <button class="w-full bg-black text-white px-4 py-3 font-bold uppercase text-xs tracking-widest hover:bg-white hover:text-black transition">Subscribe</button>
+            </div>
+
+            <div>
+                <h4 class="font-serif text-lg text-white mb-6 border-l-2 border-onyx-gold pl-3">Follow Us</h4>
+                <div class="flex gap-4">
+                    <a href="#" class="w-12 h-12 border border-white/10 flex items-center justify-center text-gray-400 hover:bg-onyx-gold hover:text-black hover:border-onyx-gold transition"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="w-12 h-12 border border-white/10 flex items-center justify-center text-gray-400 hover:bg-onyx-gold hover:text-black hover:border-onyx-gold transition"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" class="w-12 h-12 border border-white/10 flex items-center justify-center text-gray-400 hover:bg-onyx-gold hover:text-black hover:border-onyx-gold transition"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+        </aside>
+    </div>
+
+    <footer class="bg-black text-white pt-24 pb-12 border-t border-white/10">
+        <div class="max-w-[1400px] mx-auto px-6 grid md:grid-cols-4 gap-12 mb-16">
+            <div>
+                <a href="#" class="flex items-center gap-2 mb-6">
+                    <div class="w-8 h-8 border border-onyx-gold flex items-center justify-center rotate-45">
+                        <span class="-rotate-45 font-serif font-bold text-onyx-gold">O</span>
+                    </div>
+                    <span class="font-serif text-2xl font-bold tracking-widest">ONYX</span>
+                </a>
+                <p class="text-gray-500 text-sm leading-relaxed mb-6">
+                    Setting the gold standard for real estate in Bangladesh.
+                </p>
+            </div>
+            <div>
+                <h4 class="font-serif text-lg mb-6 text-onyx-gold">Navigate</h4>
+                <ul class="space-y-3 text-sm text-gray-500">
+                    <li><a href="properties.html" class="hover:text-white transition">Buy Property</a></li>
+                    <li><a href="sell-land.html" class="hover:text-white transition">Sell Property</a></li>
+                    <li><a href="new-projects.html" class="hover:text-white transition">New Projects</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-serif text-lg mb-6 text-onyx-gold">Legal</h4>
+                <ul class="space-y-3 text-sm text-gray-500">
+                    <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-white transition">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-serif text-lg mb-6 text-onyx-gold">Contact</h4>
+                <ul class="space-y-4 text-sm text-gray-500">
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-location-dot mt-1 text-onyx-gold"></i> Gulshan 1, Dhaka-1212</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-phone text-onyx-gold"></i> +880 1711-000-000</li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-white/5 pt-8 text-center text-xs text-gray-600 uppercase tracking-widest">
+            © 2026 Onyx Realty. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        function filterNews(category) {
+            const items = document.querySelectorAll('.news-item');
+            
+            items.forEach(item => {
+                if (category === 'all' || item.getAttribute('data-category') === category) {
+                    item.style.display = 'flex';
+                    // Optional: Fade in effect
+                    item.style.opacity = '0';
+                    setTimeout(() => item.style.opacity = '1', 50);
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+    </script>
+
+</body>
+</html>

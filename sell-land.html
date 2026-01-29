@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sell or Partner | Onyx Realty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        onyx: {
+                            black: '#050505',
+                            charcoal: '#121212',
+                            card: '#1e1e1e',
+                            gold: '#d4af37',
+                            goldlight: '#f3e5ab',
+                            silver: '#a1a1aa'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Lato"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.6s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Custom Checkbox */
+        .onyx-check:checked {
+            background-color: #d4af37;
+            border-color: #d4af37;
+        }
+    </style>
+</head>
+<body class="bg-onyx-black text-gray-300 font-sans antialiased">
+
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-500 bg-onyx-black/90 backdrop-blur-md border-b border-white/5 py-4">
+        <div class="max-w-[1400px] mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 group">
+                <div class="w-10 h-10 border border-onyx-gold flex items-center justify-center rotate-45 group-hover:bg-onyx-gold group-hover:text-black transition duration-500">
+                    <span class="-rotate-45 font-serif font-bold text-xl text-onyx-gold group-hover:text-black">O</span>
+                </div>
+                <div class="ml-2">
+                    <h2 class="font-serif text-2xl font-bold text-white tracking-widest leading-none">ONYX</h2>
+                    <p class="text-[9px] text-onyx-gold uppercase tracking-[0.4em]">Realty</p>
+                </div>
+            </a>
+            <ul class="hidden xl:flex items-center gap-10 font-sans text-xs font-bold uppercase tracking-widest text-white">
+                <li><a href="index.html" class="hover:text-onyx-gold transition">Home</a></li>
+                <li><a href="properties.html" class="hover:text-onyx-gold transition">Buy</a></li>
+                <li><a href="new-projects.html" class="hover:text-onyx-gold transition">New Projects</a></li>
+                <li><a href="sell-land.html" class="text-onyx-gold border-b border-onyx-gold pb-1">Sell</a></li>
+                <li><a href="interior-studio.html" class="hover:text-onyx-gold transition">Interior</a></li>
+                <li><a href="contact.html" class="hover:text-onyx-gold transition">Contact</a></li>
+            </ul>
+            <div class="flex items-center gap-4">
+                <a href="contact.html" class="text-xs font-bold uppercase tracking-widest text-gray-400 hover:text-white transition">Valuation</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative pt-32 pb-20 px-6 border-b border-white/5 bg-onyx-charcoal overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/dark-matter.png')] opacity-20"></div>
+        <div class="max-w-[1200px] mx-auto text-center relative z-10">
+            <span class="text-onyx-gold text-xs font-bold uppercase tracking-[0.4em] mb-4 block">Landowner Services</span>
+            <h1 class="font-serif text-5xl md:text-7xl text-white mb-8">Unlock Your Legacy</h1>
+            <p class="text-gray-400 max-w-2xl mx-auto text-lg font-light leading-relaxed mb-12">
+                Turn your land into a landmark. Partner with Onyx for a Joint Venture development or secure a premium outright sale to our investor network.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-6">
+                <a href="#valuation-form" class="bg-onyx-gold text-black px-10 py-4 font-bold uppercase tracking-widest text-xs hover:bg-white transition">Request Valuation</a>
+                <a href="#jv-calculator" class="border border-white/20 text-white px-10 py-4 font-bold uppercase tracking-widest text-xs hover:border-onyx-gold hover:text-onyx-gold transition">Calculate Returns</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-24 px-6 bg-onyx-black">
+        <div class="max-w-[1400px] mx-auto grid md:grid-cols-3 gap-12 text-center">
+            <div class="reveal">
+                <div class="w-16 h-16 border border-onyx-gold rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fa-solid fa-user-secret text-2xl text-onyx-gold"></i>
+                </div>
+                <h3 class="font-serif text-xl text-white mb-4">Absolute Privacy</h3>
+                <p class="text-gray-500 text-sm leading-relaxed">Your property details are shared only with vetted buyers. No public signboards unless requested.</p>
+            </div>
+            <div class="reveal" style="transition-delay: 100ms;">
+                <div class="w-16 h-16 border border-onyx-gold rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fa-solid fa-hand-holding-dollar text-2xl text-onyx-gold"></i>
+                </div>
+                <h3 class="font-serif text-xl text-white mb-4">Highest Valuation</h3>
+                <p class="text-gray-500 text-sm leading-relaxed">We use predictive data modeling to justify premium pricing to potential developers and investors.</p>
+            </div>
+            <div class="reveal" style="transition-delay: 200ms;">
+                <div class="w-16 h-16 border border-onyx-gold rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fa-solid fa-file-contract text-2xl text-onyx-gold"></i>
+                </div>
+                <h3 class="font-serif text-xl text-white mb-4">Legal Shield</h3>
+                <p class="text-gray-500 text-sm leading-relaxed">Our legal team drafts ironclad Joint Venture agreements to protect your land rights during construction.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="jv-calculator" class="py-24 px-6 bg-onyx-charcoal border-y border-white/5">
+        <div class="max-w-[1200px] mx-auto">
+            <div class="grid lg:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="font-serif text-3xl text-white mb-6">Development vs. Sale</h2>
+                    <p class="text-gray-400 mb-8 font-light leading-relaxed">
+                        See the potential profit difference between selling your land today versus partnering for a development project (50-50 ratio).
+                    </p>
+                    
+                    <div class="space-y-6 bg-onyx-black p-8 border border-white/10">
+                        <div>
+                            <label class="block text-gray-500 text-xs uppercase tracking-widest mb-2">Land Size (Katha)</label>
+                            <input type="range" id="landSize" min="3" max="20" value="5" class="w-full h-1 bg-white/20 rounded-lg appearance-none cursor-pointer">
+                            <div class="flex justify-between text-onyx-gold text-xs font-bold mt-2">
+                                <span>3 Katha</span>
+                                <span id="sizeDisplay">5 Katha</span>
+                                <span>20 Katha</span>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-gray-500 text-xs uppercase tracking-widest mb-2">Location Value (Per Katha)</label>
+                            <select id="locValue" class="w-full bg-onyx-charcoal border border-white/10 text-white p-3 text-sm focus:border-onyx-gold outline-none">
+                                <option value="80000000">Gulshan (8 Cr/Katha)</option>
+                                <option value="60000000">Banani (6 Cr/Katha)</option>
+                                <option value="40000000">Baridhara (4 Cr/Katha)</option>
+                                <option value="15000000">Bashundhara (1.5 Cr/Katha)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-br from-onyx-gold/20 to-onyx-black p-10 border border-onyx-gold/30 flex flex-col justify-center">
+                    <div class="mb-8 text-center">
+                        <p class="text-gray-400 text-xs uppercase tracking-widest mb-2">Outright Sale Value</p>
+                        <p class="font-serif text-4xl text-white" id="saleValue">৳ 40 Cr</p>
+                    </div>
+                    <div class="border-t border-white/10 my-4"></div>
+                    <div class="mt-4 text-center">
+                        <p class="text-gray-400 text-xs uppercase tracking-widest mb-2">Est. JV Asset Value (Apartments)</p>
+                        <p class="font-serif text-5xl text-onyx-gold" id="jvValue">৳ 65 Cr</p>
+                        <p class="text-green-500 text-xs font-bold mt-2 uppercase tracking-widest">+62% Profit Potential</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-onyx-black">
+        <div class="max-w-[1200px] mx-auto">
+            <h2 class="font-serif text-3xl text-white mb-16 text-center">The Partnership Roadmap</h2>
+            <div class="grid md:grid-cols-4 gap-8 text-center relative">
+                <div class="hidden md:block absolute top-6 left-0 w-full h-px bg-white/10 -z-0"></div>
+                
+                <div class="relative z-10 reveal">
+                    <div class="w-12 h-12 bg-onyx-black border border-onyx-gold rounded-full flex items-center justify-center text-onyx-gold font-bold mx-auto mb-6">1</div>
+                    <h4 class="font-serif text-white text-lg mb-2">Evaluation</h4>
+                    <p class="text-xs text-gray-500">Legal audit & soil test analysis.</p>
+                </div>
+                <div class="relative z-10 reveal" style="transition-delay: 100ms;">
+                    <div class="w-12 h-12 bg-onyx-black border border-white/20 rounded-full flex items-center justify-center text-gray-400 font-bold mx-auto mb-6">2</div>
+                    <h4 class="font-serif text-white text-lg mb-2">Proposal</h4>
+                    <p class="text-xs text-gray-500">Signing money & sharing ratio.</p>
+                </div>
+                <div class="relative z-10 reveal" style="transition-delay: 200ms;">
+                    <div class="w-12 h-12 bg-onyx-black border border-white/20 rounded-full flex items-center justify-center text-gray-400 font-bold mx-auto mb-6">3</div>
+                    <h4 class="font-serif text-white text-lg mb-2">Approval</h4>
+                    <p class="text-xs text-gray-500">RAJUK plan submission.</p>
+                </div>
+                <div class="relative z-10 reveal" style="transition-delay: 300ms;">
+                    <div class="w-12 h-12 bg-onyx-black border border-white/20 rounded-full flex items-center justify-center text-gray-400 font-bold mx-auto mb-6">4</div>
+                    <h4 class="font-serif text-white text-lg mb-2">Execution</h4>
+                    <p class="text-xs text-gray-500">Construction & Handover.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="valuation-form" class="py-24 px-6 bg-onyx-charcoal border-t border-white/5">
+        <div class="max-w-[800px] mx-auto bg-onyx-black p-12 border border-white/10 shadow-2xl relative">
+            <div class="absolute top-0 left-0 w-full h-1 bg-onyx-gold"></div>
+            <h2 class="font-serif text-3xl text-white mb-8 text-center">Property Details</h2>
+            
+            <form class="space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-gray-500 text-xs uppercase tracking-widest mb-2">Owner Name</label>
+                        <input type="text" class="w-full bg-onyx-charcoal border border-white/10 p-3 text-white focus:border-onyx-gold outline-none transition">
+                    </div>
+                    <div>
+                        <label class="block text-gray-500 text-xs uppercase tracking-widest mb-2">Phone</label>
+                        <input type="text" class="w-full bg-onyx-charcoal border border-white/10 p-3 text-white focus:border-onyx-gold outline-none transition">
+                    </div>
+                </div>
+                
+                <div>
+                    <label class="block text-gray-500 text-xs uppercase tracking-widest mb-2">Property Location</label>
+                    <input type="text" class="w-full bg-onyx-charcoal border border-white/10 p-3 text-white focus:border-onyx-gold outline-none transition" placeholder="e.g. Plot 5, Road 12, Gulshan">
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-gray-500 text-xs uppercase tracking-widest mb-2">Land Size</label>
+                        <input type="text" class="w-full bg-onyx-charcoal border border-white/10 p-3 text-white focus:border-onyx-gold outline-none transition" placeholder="e.g. 5 Katha">
+                    </div>
+                    <div>
+                        <label class="block text-gray-500 text-xs uppercase tracking-widest mb-2">Intent</label>
+                        <select class="w-full bg-onyx-charcoal border border-white/10 p-3 text-white focus:border-onyx-gold outline-none transition">
+                            <option>Outright Sale</option>
+                            <option>Joint Venture (Development)</option>
+                            <option>Just Valuation</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-3">
+                    <input type="checkbox" class="accent-onyx-gold w-4 h-4 bg-black border-white/20 onyx-check">
+                    <label class="text-xs text-gray-500">I confirm I am the legal owner or attorney of this property.</label>
+                </div>
+
+                <button class="w-full bg-onyx-gold text-black py-4 font-bold uppercase tracking-widest hover:bg-white transition mt-4">Submit for Review</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-onyx-black">
+        <div class="max-w-[800px] mx-auto">
+            <h2 class="font-serif text-3xl text-white mb-12 text-center">Landowner FAQ</h2>
+            <div class="space-y-4">
+                <details class="group bg-onyx-charcoal p-6 border border-white/5 cursor-pointer">
+                    <summary class="flex justify-between items-center font-serif text-white list-none">
+                        <span>What is the Signing Money amount?</span>
+                        <i class="fa-solid fa-plus text-onyx-gold group-open:rotate-45 transition"></i>
+                    </summary>
+                    <p class="text-sm text-gray-400 mt-4 leading-relaxed font-sans">Signing money depends on the location and demand. In prime areas like Gulshan, it can range from 2Cr to 10Cr, adjusted against the landowners' share ratio.</p>
+                </details>
+                <details class="group bg-onyx-charcoal p-6 border border-white/5 cursor-pointer">
+                    <summary class="flex justify-between items-center font-serif text-white list-none">
+                        <span>Who pays for the plan approval?</span>
+                        <i class="fa-solid fa-plus text-onyx-gold group-open:rotate-45 transition"></i>
+                    </summary>
+                    <p class="text-sm text-gray-400 mt-4 leading-relaxed font-sans">Onyx Realty (or the partner developer) bears all costs related to architectural design, soil testing, and RAJUK plan approval fees.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black text-white pt-24 pb-12 border-t border-white/10">
+        <div class="max-w-[1400px] mx-auto px-6 grid md:grid-cols-4 gap-12 mb-16">
+            <div>
+                <a href="#" class="flex items-center gap-2 mb-6">
+                    <div class="w-8 h-8 border border-onyx-gold flex items-center justify-center rotate-45">
+                        <span class="-rotate-45 font-serif font-bold text-onyx-gold">O</span>
+                    </div>
+                    <span class="font-serif text-2xl font-bold tracking-widest">ONYX</span>
+                </a>
+                <p class="text-gray-500 text-sm leading-relaxed mb-6">
+                    Setting the gold standard for real estate in Bangladesh.
+                </p>
+            </div>
+            <div>
+                <h4 class="font-serif text-lg mb-6 text-onyx-gold">Navigate</h4>
+                <ul class="space-y-3 text-sm text-gray-500">
+                    <li><a href="properties.html" class="hover:text-white transition">Buy Property</a></li>
+                    <li><a href="sell-land.html" class="hover:text-white transition">Sell Property</a></li>
+                    <li><a href="new-projects.html" class="text-white transition">New Projects</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-serif text-lg mb-6 text-onyx-gold">Legal</h4>
+                <ul class="space-y-3 text-sm text-gray-500">
+                    <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-white transition">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-serif text-lg mb-6 text-onyx-gold">Contact</h4>
+                <ul class="space-y-4 text-sm text-gray-500">
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-location-dot mt-1 text-onyx-gold"></i> Gulshan 1, Dhaka-1212</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-phone text-onyx-gold"></i> +880 1711-000-000</li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-white/5 pt-8 text-center text-xs text-gray-600 uppercase tracking-widest">
+            © 2026 Onyx Realty. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        const landInput = document.getElementById('landSize');
+        const locInput = document.getElementById('locValue');
+        const sizeDisplay = document.getElementById('sizeDisplay');
+        const saleDisplay = document.getElementById('saleValue');
+        const jvDisplay = document.getElementById('jvValue');
+
+        function calculateJV() {
+            const size = parseInt(landInput.value);
+            const rate = parseInt(locInput.value);
+            
+            // Update Display Text
+            sizeDisplay.innerText = size + " Katha";
+
+            // Sale Value = Size * Rate
+            const saleVal = size * rate;
+            
+            // JV Value = Sale Value * 1.6 (Approx 60% gain in asset value post construction)
+            const jvVal = saleVal * 1.62; 
+
+            // Format
+            saleDisplay.innerText = "৳ " + (saleVal / 10000000).toFixed(2) + " Cr";
+            jvDisplay.innerText = "৳ " + (jvVal / 10000000).toFixed(2) + " Cr";
+        }
+
+        landInput.addEventListener('input', calculateJV);
+        locInput.addEventListener('change', calculateJV);
+        calculateJV(); // Init
+
+        // Scroll Animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) entry.target.classList.add('active');
+            });
+        }, {threshold: 0.1});
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+
+</body>
+</html>

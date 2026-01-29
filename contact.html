@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Onyx Realty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        onyx: {
+                            black: '#050505',
+                            charcoal: '#121212',
+                            card: '#1e1e1e',
+                            gold: '#d4af37',
+                            goldlight: '#f3e5ab',
+                            silver: '#a1a1aa'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Lato"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in-section.is-visible {
+            opacity: 1;
+            transform: none;
+        }
+        /* Custom Map Filter */
+        .map-grayscale {
+            filter: grayscale(100%) invert(90%) contrast(120%);
+        }
+        .time-slot.selected {
+            background-color: #d4af37;
+            color: black;
+            border-color: #d4af37;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body class="bg-onyx-black text-gray-300 font-sans antialiased">
+
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-500 bg-onyx-black/90 backdrop-blur-md border-b border-white/5 py-4">
+        <div class="max-w-[1400px] mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 group">
+                <div class="w-10 h-10 border border-onyx-gold flex items-center justify-center rotate-45 group-hover:bg-onyx-gold group-hover:text-black transition duration-500">
+                    <span class="-rotate-45 font-serif font-bold text-xl text-onyx-gold group-hover:text-black">O</span>
+                </div>
+                <div class="ml-2">
+                    <h2 class="font-serif text-2xl font-bold text-white tracking-widest leading-none">ONYX</h2>
+                    <p class="text-[9px] text-onyx-gold uppercase tracking-[0.4em]">Realty</p>
+                </div>
+            </a>
+            <ul class="hidden xl:flex items-center gap-10 font-sans text-xs font-bold uppercase tracking-widest text-white">
+                <li><a href="index.html" class="hover:text-onyx-gold transition">Home</a></li>
+                <li><a href="properties.html" class="hover:text-onyx-gold transition">Buy</a></li>
+                <li><a href="new-projects.html" class="hover:text-onyx-gold transition">New Projects</a></li>
+                <li><a href="sell-land.html" class="hover:text-onyx-gold transition">Sell</a></li>
+                <li><a href="interior-studio.html" class="hover:text-onyx-gold transition">Interior</a></li>
+                <li><a href="contact.html" class="text-onyx-gold border-b border-onyx-gold pb-1">Contact</a></li>
+            </ul>
+            <div class="flex items-center gap-4">
+                <a href="properties.html" class="text-xs font-bold uppercase tracking-widest text-gray-400 hover:text-white transition">Find Property</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-onyx-black py-32 px-6 text-center border-b border-white/5 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-white/5 to-transparent skew-x-12 transform translate-x-20"></div>
+        <div class="relative z-10">
+            <span class="text-onyx-gold text-xs font-bold uppercase tracking-[0.4em] mb-4 block">Concierge Service</span>
+            <h1 class="font-serif font-bold text-5xl md:text-7xl text-white mb-6 tracking-tight">Let's Build <br><span class="text-onyx-gold italic">Something Solid.</span></h1>
+            <p class="text-gray-400 max-w-2xl mx-auto text-lg font-light leading-relaxed">Whether you are buying your first home or developing a high-rise, our private office is ready to assist.</p>
+        </div>
+    </header>
+
+    <section class="max-w-[1200px] mx-auto px-6 -mt-16 relative z-10 grid md:grid-cols-3 gap-8">
+        <div class="bg-onyx-card p-10 shadow-2xl border border-white/10 hover:border-onyx-gold transition duration-500 group">
+            <i class="fa-solid fa-phone text-3xl text-gray-500 mb-6 group-hover:text-onyx-gold transition"></i>
+            <h3 class="font-serif font-bold text-2xl text-white uppercase mb-2">Sales Hotline</h3>
+            <p class="text-sm text-gray-500 mb-4">For property inquiries & pricing.</p>
+            <p class="font-serif font-bold text-xl text-white group-hover:text-onyx-gold transition">+880 1711 555 666</p>
+            <p class="text-[10px] font-bold text-onyx-gold uppercase tracking-widest mt-2">Available 9am - 8pm</p>
+        </div>
+        <div class="bg-onyx-card p-10 shadow-2xl border border-white/10 hover:border-onyx-gold transition duration-500 group">
+            <i class="fa-solid fa-envelope text-3xl text-gray-500 mb-6 group-hover:text-onyx-gold transition"></i>
+            <h3 class="font-serif font-bold text-2xl text-white uppercase mb-2">Private Office</h3>
+            <p class="text-sm text-gray-500 mb-4">Send us your floor plans or deeds.</p>
+            <p class="font-serif font-bold text-xl text-white group-hover:text-onyx-gold transition">hello@onyx.bd</p>
+            <p class="text-[10px] font-bold text-onyx-gold uppercase tracking-widest mt-2">Response in 24h</p>
+        </div>
+        <div class="bg-onyx-card p-10 shadow-2xl border border-white/10 hover:border-onyx-gold transition duration-500 group">
+            <i class="fa-solid fa-location-dot text-3xl text-gray-500 mb-6 group-hover:text-onyx-gold transition"></i>
+            <h3 class="font-serif font-bold text-2xl text-white uppercase mb-2">Head Office</h3>
+            <p class="text-sm text-gray-500 mb-4">Come for a coffee.</p>
+            <p class="font-serif font-bold text-xl text-white group-hover:text-onyx-gold transition">Gulshan Avenue, Dhaka</p>
+            <a href="#map" class="text-[10px] font-bold text-onyx-gold uppercase tracking-widest mt-2 block hover:underline">View on Map</a>
+        </div>
+    </section>
+
+    <section class="py-24 px-6" id="map">
+        <div class="max-w-[1400px] mx-auto bg-onyx-card border border-white/10 shadow-2xl overflow-hidden flex flex-col lg:flex-row">
+            
+            <div class="lg:w-1/2 relative min-h-[500px] bg-black group">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.055660233478!2d90.4125!3d23.7956!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c7a0f4b63879%3A0xa2e29367255d6b41!2sGulshan%201%2C%20Dhaka!5e0!3m2!1sen!2sbd!4v1600000000000!5m2!1sen!2sbd" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" class="map-grayscale opacity-50 group-hover:opacity-80 transition duration-1000"></iframe>
+                
+                <div class="absolute bottom-8 left-8 bg-onyx-black border border-onyx-gold p-6 shadow-lg max-w-xs">
+                    <h4 class="font-serif font-bold text-lg text-white uppercase mb-2">Onyx Tower</h4>
+                    <p class="text-xs text-gray-400 leading-relaxed font-sans">Level 5, Plot 12, Road 103<br>Gulshan 2, Dhaka-1212</p>
+                </div>
+            </div>
+
+            <div class="lg:w-1/2 p-12 lg:p-16 relative">
+                <h3 class="font-serif font-bold text-3xl text-white uppercase mb-8">Send a Message</h3>
+                
+                <div id="successMsg" class="hidden absolute inset-0 bg-onyx-card z-10 flex-col items-center justify-center text-center p-12">
+                    <div class="w-20 h-20 border-2 border-onyx-gold rounded-full flex items-center justify-center text-onyx-gold text-4xl mb-6 animate-bounce">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+                    <h4 class="font-serif font-bold text-2xl text-white uppercase mb-2">Inquiry Received</h4>
+                    <p class="text-gray-500 mb-8">Our concierge team has been notified. We will call you shortly.</p>
+                    <button onclick="location.reload()" class="border-b border-onyx-gold text-onyx-gold font-bold uppercase text-xs pb-1 hover:text-white hover:border-white transition">Send Another</button>
+                </div>
+
+                <form id="contactForm" onsubmit="return handleForm(event)" class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-[10px] font-bold text-onyx-gold uppercase tracking-widest mb-2">Full Name</label>
+                            <input type="text" required class="w-full bg-black border border-white/10 p-4 font-sans text-sm text-white focus:border-onyx-gold outline-none transition placeholder-gray-700" placeholder="JAHID HASAN">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-bold text-onyx-gold uppercase tracking-widest mb-2">Phone Number</label>
+                            <input type="text" required class="w-full bg-black border border-white/10 p-4 font-sans text-sm text-white focus:border-onyx-gold outline-none transition placeholder-gray-700" placeholder="017...">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-[10px] font-bold text-onyx-gold uppercase tracking-widest mb-2">Interest</label>
+                        <select class="w-full bg-black border border-white/10 p-4 font-sans text-sm text-white focus:border-onyx-gold outline-none transition cursor-pointer">
+                            <option>Buying Property</option>
+                            <option>Selling Property</option>
+                            <option>Landshare Investment</option>
+                            <option>Interior Design</option>
+                            <option>Legal Service</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-[10px] font-bold text-onyx-gold uppercase tracking-widest mb-2">Message</label>
+                        <textarea rows="4" required class="w-full bg-black border border-white/10 p-4 font-sans text-sm text-white focus:border-onyx-gold outline-none transition placeholder-gray-700" placeholder="Tell us about your requirements..."></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full bg-white text-black py-4 font-bold uppercase tracking-widest text-xs hover:bg-onyx-gold transition">Submit Request</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-onyx-charcoal border-y border-white/5">
+        <div class="max-w-[1000px] mx-auto text-center">
+            <h2 class="font-serif font-bold text-3xl text-white uppercase mb-4">Book a Site Visit</h2>
+            <p class="text-gray-500 mb-12 font-light">Select a time slot to visit our Gulshan Sales Center or a Project Site.</p>
+            
+            <div class="bg-onyx-black p-8 border border-white/10 rounded-none">
+                <div class="flex justify-between mb-8 overflow-x-auto pb-4 gap-4">
+                    <button class="flex-1 min-w-[100px] p-4 border border-onyx-gold bg-onyx-gold text-black text-center group">
+                        <span class="block text-[10px] uppercase font-bold opacity-70">Today</span>
+                        <span class="block font-serif font-bold text-xl">OCT 28</span>
+                    </button>
+                    <button class="flex-1 min-w-[100px] p-4 border border-white/10 hover:border-white text-center text-gray-500 hover:text-white transition">
+                        <span class="block text-[10px] uppercase font-bold opacity-70">Tomorrow</span>
+                        <span class="block font-serif font-bold text-xl">OCT 29</span>
+                    </button>
+                    <button class="flex-1 min-w-[100px] p-4 border border-white/10 hover:border-white text-center text-gray-500 hover:text-white transition">
+                        <span class="block text-[10px] uppercase font-bold opacity-70">Wednesday</span>
+                        <span class="block font-serif font-bold text-xl">OCT 30</span>
+                    </button>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+                    <button class="time-slot p-3 border border-white/10 font-bold text-xs text-gray-400 hover:border-onyx-gold hover:text-white transition uppercase tracking-widest" onclick="selectTime(this)">10:00 AM</button>
+                    <button class="time-slot p-3 border border-white/10 font-bold text-xs text-gray-400 hover:border-onyx-gold hover:text-white transition uppercase tracking-widest" onclick="selectTime(this)">11:30 AM</button>
+                    <button class="time-slot p-3 border border-white/10 font-bold text-xs text-gray-400 hover:border-onyx-gold hover:text-white transition uppercase tracking-widest" onclick="selectTime(this)">02:00 PM</button>
+                    <button class="time-slot p-3 border border-white/10 font-bold text-xs text-gray-400 hover:border-onyx-gold hover:text-white transition uppercase tracking-widest" onclick="selectTime(this)">04:30 PM</button>
+                    <button class="time-slot p-3 border border-white/10 font-bold text-xs text-gray-400 hover:border-onyx-gold hover:text-white transition uppercase tracking-widest" onclick="selectTime(this)">05:00 PM</button>
+                    <button class="time-slot p-3 border border-white/10 font-bold text-xs text-gray-400 hover:border-onyx-gold hover:text-white transition uppercase tracking-widest" onclick="selectTime(this)">06:00 PM</button>
+                    <button class="p-3 bg-white/5 border border-transparent font-bold text-xs text-gray-600 cursor-not-allowed decoration-line-through uppercase tracking-widest">07:00 PM</button>
+                    <button class="time-slot p-3 border border-white/10 font-bold text-xs text-gray-400 hover:border-onyx-gold hover:text-white transition uppercase tracking-widest" onclick="selectTime(this)">08:00 PM</button>
+                </div>
+
+                <div id="bookingConfirmation" class="hidden bg-onyx-gold/10 text-onyx-gold p-4 text-xs font-bold uppercase tracking-widest border border-onyx-gold">
+                    <i class="fa-solid fa-calendar-check mr-2"></i> Slot Selected: <span id="selectedTimeDisplay"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-onyx-black">
+        <div class="max-w-[800px] mx-auto">
+            <h2 class="font-serif font-bold text-3xl text-white uppercase mb-10 text-center">Common Questions</h2>
+            <div class="space-y-4">
+                <details class="group bg-onyx-charcoal p-6 border-l-2 border-transparent hover:border-onyx-gold transition cursor-pointer">
+                    <summary class="flex justify-between items-center font-serif text-white list-none">
+                        <span>Do you charge for site visits?</span>
+                        <i class="fa-solid fa-chevron-down text-gray-500 group-open:rotate-180 transition"></i>
+                    </summary>
+                    <p class="text-sm text-gray-400 mt-4 leading-relaxed font-sans">No, all site visits within Dhaka city are complimentary. We provide luxury transportation from our Gulshan office if needed.</p>
+                </details>
+                <details class="group bg-onyx-charcoal p-6 border-l-2 border-transparent hover:border-onyx-gold transition cursor-pointer">
+                    <summary class="flex justify-between items-center font-serif text-white list-none">
+                        <span>Are you open on Fridays?</span>
+                        <i class="fa-solid fa-chevron-down text-gray-500 group-open:rotate-180 transition"></i>
+                    </summary>
+                    <p class="text-sm text-gray-400 mt-4 leading-relaxed font-sans">Our sales office is open on Fridays from 3 PM to 8 PM by appointment only. Construction sites are closed.</p>
+                </details>
+                <details class="group bg-onyx-charcoal p-6 border-l-2 border-transparent hover:border-onyx-gold transition cursor-pointer">
+                    <summary class="flex justify-between items-center font-serif text-white list-none">
+                        <span>How do I complain about an agent?</span>
+                        <i class="fa-solid fa-chevron-down text-gray-500 group-open:rotate-180 transition"></i>
+                    </summary>
+                    <p class="text-sm text-gray-400 mt-4 leading-relaxed font-sans">We take professional conduct seriously. Please email management directly at compliance@onyx.bd.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 px-6 bg-onyx-black text-center border-t border-white/5">
+        <p class="text-onyx-gold text-xs font-bold uppercase tracking-[0.3em] mb-8">Follow Our Projects</p>
+        <div class="flex justify-center gap-8">
+            <a href="#" class="w-16 h-16 border border-white/10 flex items-center justify-center text-gray-500 text-2xl hover:text-black hover:bg-onyx-gold hover:border-onyx-gold transition duration-300"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="w-16 h-16 border border-white/10 flex items-center justify-center text-gray-500 text-2xl hover:text-black hover:bg-onyx-gold hover:border-onyx-gold transition duration-300"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="w-16 h-16 border border-white/10 flex items-center justify-center text-gray-500 text-2xl hover:text-black hover:bg-onyx-gold hover:border-onyx-gold transition duration-300"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" class="w-16 h-16 border border-white/10 flex items-center justify-center text-gray-500 text-2xl hover:text-black hover:bg-onyx-gold hover:border-onyx-gold transition duration-300"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+    </section>
+
+    <footer class="bg-black text-white pt-24 pb-12 border-t border-white/10">
+        <div class="max-w-[1400px] mx-auto px-6 grid md:grid-cols-4 gap-12 mb-16">
+            <div>
+                <a href="#" class="flex items-center gap-2 mb-6">
+                    <div class="w-8 h-8 border border-onyx-gold flex items-center justify-center rotate-45">
+                        <span class="-rotate-45 font-serif font-bold text-onyx-gold">O</span>
+                    </div>
+                    <span class="font-serif text-2xl font-bold tracking-widest">ONYX</span>
+                </a>
+                <p class="text-gray-500 text-sm leading-relaxed mb-6">
+                    Setting the gold standard for real estate in Bangladesh.
+                </p>
+            </div>
+            <div>
+                <h4 class="font-serif text-lg mb-6 text-onyx-gold">Navigate</h4>
+                <ul class="space-y-3 text-sm text-gray-500">
+                    <li><a href="properties.html" class="hover:text-white transition">Buy Property</a></li>
+                    <li><a href="sell-land.html" class="hover:text-white transition">Sell Property</a></li>
+                    <li><a href="new-projects.html" class="hover:text-white transition">New Projects</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-serif text-lg mb-6 text-onyx-gold">Legal</h4>
+                <ul class="space-y-3 text-sm text-gray-500">
+                    <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-white transition">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-serif text-lg mb-6 text-onyx-gold">Contact</h4>
+                <ul class="space-y-4 text-sm text-gray-500">
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-location-dot mt-1 text-onyx-gold"></i> Gulshan 1, Dhaka-1212</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-phone text-onyx-gold"></i> +880 1711-000-000</li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-white/5 pt-8 text-center text-xs text-gray-600 uppercase tracking-widest">
+            © 2026 Onyx Realty. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        // 1. Form Submission Animation
+        function handleForm(e) {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            const originalText = btn.innerText;
+            
+            btn.innerText = "SENDING...";
+            btn.classList.add('opacity-50', 'cursor-not-allowed');
+            
+            // Simulate Server Delay
+            setTimeout(() => {
+                document.getElementById('successMsg').classList.remove('hidden');
+                document.getElementById('successMsg').classList.add('flex');
+            }, 1500);
+            
+            return false;
+        }
+
+        // 2. Calendar Slot Selection
+        function selectTime(btn) {
+            // Remove active class from all
+            document.querySelectorAll('.time-slot').forEach(slot => {
+                slot.classList.remove('selected');
+            });
+            
+            // Add to clicked
+            btn.classList.add('selected');
+            
+            // Show confirmation
+            const display = document.getElementById('selectedTimeDisplay');
+            const conf = document.getElementById('bookingConfirmation');
+            
+            display.innerText = "OCT 28 at " + btn.innerText;
+            conf.classList.remove('hidden');
+        }
+
+        // 3. Scroll Reveal Logic (Reused)
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.fade-in-section').forEach(el => observer.observe(el));
+    </script>
+
+</body>
+</html>

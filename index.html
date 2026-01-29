@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onyx Realty | Premium Living Dhaka</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        onyx: {
+                            black: '#050505',
+                            charcoal: '#121212',
+                            card: '#1e1e1e',
+                            gold: '#d4af37',
+                            goldlight: '#f3e5ab',
+                            silver: '#a1a1aa'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Lato"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Preloader Styles */
+        #preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #000;
+            z-index: 9999;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: opacity 0.5s ease-out;
+        }
+        .loader-text {
+            animation: pulse 1.5s infinite;
+        }
+        
+        /* Reveal Animation Class */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Gold Gradient Text */
+        .text-gold-gradient {
+            background: linear-gradient(to right, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-onyx-black text-gray-300 font-sans antialiased overflow-x-hidden">
+
+    <div id="preloader">
+        <div class="text-center">
+            <h1 class="font-serif text-4xl text-onyx-gold tracking-widest loader-text">ONYX</h1>
+            <p class="text-xs uppercase tracking-[0.3em] text-gray-500 mt-2">Loading Luxury...</p>
+        </div>
+    </div>
+
+    <div class="bg-black border-b border-white/10 py-3 text-xs hidden md:block">
+        <div class="max-w-[1400px] mx-auto px-6 flex justify-between items-center">
+            <div class="flex gap-6 tracking-wider text-gray-400">
+                <span><i class="fa-solid fa-location-dot text-onyx-gold mr-2"></i> Gulshan Avenue, Dhaka</span>
+                <span><i class="fa-solid fa-phone text-onyx-gold mr-2"></i> +880 1711-000-000</span>
+            </div>
+            <div class="flex gap-4">
+                <a href="#" class="hover:text-onyx-gold transition">Private Office</a>
+                <span class="text-gray-700">|</span>
+                <a href="#" class="hover:text-onyx-gold transition">Login</a>
+            </div>
+        </div>
+    </div>
+
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-500 bg-transparent py-6 border-b border-white/5">
+        <div class="max-w-[1400px] mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 group">
+                <div class="w-10 h-10 border border-onyx-gold flex items-center justify-center rotate-45 group-hover:bg-onyx-gold group-hover:text-black transition duration-500">
+                    <span class="-rotate-45 font-serif font-bold text-xl text-onyx-gold group-hover:text-black">O</span>
+                </div>
+                <div class="ml-2">
+                    <h2 class="font-serif text-2xl font-bold text-white tracking-widest leading-none">ONYX</h2>
+                    <p class="text-[9px] text-onyx-gold uppercase tracking-[0.4em]">Realty</p>
+                </div>
+            </a>
+
+            <ul class="hidden xl:flex items-center gap-10 font-sans text-xs font-bold uppercase tracking-widest text-white">
+                <li><a href="index.html" class="text-onyx-gold border-b border-onyx-gold pb-1">Home</a></li>
+                <li><a href="properties.html" class="hover:text-onyx-gold transition">Buy</a></li>
+                <li><a href="new-projects.html" class="hover:text-onyx-gold transition">New Projects</a></li>
+                <li><a href="sell-land.html" class="hover:text-onyx-gold transition">Sell</a></li>
+                <li><a href="interior-studio.html" class="hover:text-onyx-gold transition">Interior</a></li>
+                <li><a href="news.html" class="hover:text-onyx-gold transition">News</a></li>
+                <li><a href="contact.html" class="hover:text-onyx-gold transition">Contact</a></li>
+            </ul>
+
+            <button class="xl:hidden text-white text-2xl" onclick="toggleMenu()">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+        </div>
+
+        <div id="mobileMenu" class="fixed top-0 right-0 h-screen w-64 bg-onyx-card transform translate-x-full transition-transform duration-300 shadow-2xl z-50">
+            <div class="p-6 flex justify-end">
+                <button onclick="toggleMenu()" class="text-white text-2xl"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <ul class="flex flex-col p-6 space-y-6 font-serif text-lg text-white">
+                <li><a href="index.html" class="text-onyx-gold">Home</a></li>
+                <li><a href="properties.html">Buy Property</a></li>
+                <li><a href="new-projects.html">Projects</a></li>
+                <li><a href="sell-land.html">Sell Land</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="relative h-screen w-full overflow-hidden flex items-center justify-center">
+        <div class="absolute inset-0 bg-black">
+            <img src="https://images.unsplash.com/photo-1600607686527-6fb886090705?q=80&w=2000" class="w-full h-full object-cover opacity-40 animate-pulse-slow">
+            <div class="absolute inset-0 bg-gradient-to-t from-onyx-black via-transparent to-black/60"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-6 max-w-5xl pt-20">
+            <p class="text-onyx-gold text-xs font-bold uppercase tracking-[0.5em] mb-6 reveal">Est. 2010 • Dhaka</p>
+            <h1 class="font-serif text-5xl md:text-8xl text-white mb-8 leading-tight reveal" style="transition-delay: 100ms;">
+                The Art of <br> <span class="italic text-gold-gradient">Dark Luxury.</span>
+            </h1>
+            <p class="text-gray-400 text-lg max-w-2xl mx-auto mb-12 font-light reveal" style="transition-delay: 200ms;">
+                Exclusive penthouses in Gulshan, waterfront villas in Baridhara, and high-yield commercial assets.
+            </p>
+            
+            <div class="bg-white/10 backdrop-blur-md border border-white/20 p-2 max-w-4xl mx-auto flex flex-col md:flex-row gap-2 reveal" style="transition-delay: 300ms;">
+                <input type="text" placeholder="Location (e.g. Banani)" class="bg-onyx-black/50 text-white px-6 py-4 flex-1 outline-none placeholder-gray-500 font-sans">
+                <select class="bg-onyx-black/50 text-white px-6 py-4 flex-1 outline-none border-l border-white/10 cursor-pointer">
+                    <option class="bg-black">Property Type</option>
+                    <option class="bg-black">Penthouse</option>
+                    <option class="bg-black">Duplex</option>
+                    <option class="bg-black">Commercial</option>
+                </select>
+                <button onclick="window.location.href='properties.html'" class="bg-onyx-gold text-black px-10 py-4 font-bold uppercase tracking-widest hover:bg-white transition duration-300">
+                    Search
+                </button>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 text-white animate-bounce">
+            <i class="fa-solid fa-chevron-down text-xl"></i>
+        </div>
+    </header>
+
+    <section class="bg-onyx-charcoal py-20 border-b border-white/5">
+        <div class="max-w-[1400px] mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
+            <div class="reveal">
+                <p class="font-serif text-5xl text-white mb-2 counter" data-target="15">0</p>
+                <p class="text-xs text-onyx-gold uppercase tracking-widest">Years of Excellence</p>
+            </div>
+            <div class="reveal" style="transition-delay: 100ms;">
+                <p class="font-serif text-5xl text-white mb-2 counter" data-target="450">0</p>
+                <p class="text-xs text-onyx-gold uppercase tracking-widest">Luxury Units Sold</p>
+            </div>
+            <div class="reveal" style="transition-delay: 200ms;">
+                <p class="font-serif text-5xl text-white mb-2 counter" data-target="28">0</p>
+                <p class="text-xs text-onyx-gold uppercase tracking-widest">Design Awards</p>
+            </div>
+            <div class="reveal" style="transition-delay: 300ms;">
+                <p class="font-serif text-5xl text-white mb-2 counter" data-target="120">0</p>
+                <p class="text-xs text-onyx-gold uppercase tracking-widest">Current Listings</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-onyx-black">
+        <div class="max-w-[1400px] mx-auto">
+            <div class="text-center mb-16 reveal">
+                <h2 class="font-serif text-4xl text-white mb-4">Curated Collections</h2>
+                <div class="w-24 h-1 bg-onyx-gold mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <a href="properties.html" class="group relative h-[500px] overflow-hidden reveal">
+                    <img src="https://images.unsplash.com/photo-1600596542815-2a4d9f799054?q=80&w=600" class="w-full h-full object-cover transition duration-1000 group-hover:scale-110 grayscale group-hover:grayscale-0">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-90"></div>
+                    <div class="absolute bottom-10 left-10 border-l-4 border-onyx-gold pl-4 transition-all duration-300 group-hover:pl-6">
+                        <h3 class="font-serif text-3xl text-white italic">The Penthouses</h3>
+                        <p class="text-gray-400 text-sm mt-2 uppercase tracking-widest">Sky-high luxury in Gulshan</p>
+                    </div>
+                </a>
+                <a href="properties.html" class="group relative h-[500px] overflow-hidden reveal" style="transition-delay: 100ms;">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600" class="w-full h-full object-cover transition duration-1000 group-hover:scale-110 grayscale group-hover:grayscale-0">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-90"></div>
+                    <div class="absolute bottom-10 left-10 border-l-4 border-onyx-gold pl-4 transition-all duration-300 group-hover:pl-6">
+                        <h3 class="font-serif text-3xl text-white italic">Waterfront</h3>
+                        <p class="text-gray-400 text-sm mt-2 uppercase tracking-widest">Lake view homes in Baridhara</p>
+                    </div>
+                </a>
+                <a href="properties.html" class="group relative h-[500px] overflow-hidden reveal" style="transition-delay: 200ms;">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=600" class="w-full h-full object-cover transition duration-1000 group-hover:scale-110 grayscale group-hover:grayscale-0">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-90"></div>
+                    <div class="absolute bottom-10 left-10 border-l-4 border-onyx-gold pl-4 transition-all duration-300 group-hover:pl-6">
+                        <h3 class="font-serif text-3xl text-white italic">Corporate</h3>
+                        <p class="text-gray-400 text-sm mt-2 uppercase tracking-widest">Prime Offices in Tejgaon</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-onyx-charcoal border-y border-white/5">
+        <div class="max-w-[1400px] mx-auto grid lg:grid-cols-2 gap-16 items-center">
+            <div class="relative reveal">
+                <div class="absolute -top-6 -left-6 w-32 h-32 border-t border-l border-onyx-gold/50"></div>
+                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=800" class="w-full shadow-2xl grayscale hover:grayscale-0 transition duration-700">
+                <div class="absolute -bottom-6 -right-6 w-32 h-32 border-b border-r border-onyx-gold/50"></div>
+            </div>
+            <div class="reveal">
+                <span class="text-onyx-gold font-bold uppercase tracking-widest text-xs mb-4 block">Property of the Month</span>
+                <h2 class="font-serif text-4xl md:text-5xl text-white mb-6">The Obsidian Tower</h2>
+                <p class="text-gray-400 leading-relaxed mb-8 font-light">
+                    Located in the heart of Banani 11, this architectural marvel features smart-home integration, a rooftop infinity pool, and a private concierge service. 
+                </p>
+                <div class="grid grid-cols-3 gap-6 mb-10 text-white">
+                    <div>
+                        <p class="font-serif text-2xl text-onyx-gold">4,200</p>
+                        <p class="text-xs text-gray-500 uppercase">Sq Ft</p>
+                    </div>
+                    <div>
+                        <p class="font-serif text-2xl text-onyx-gold">4</p>
+                        <p class="text-xs text-gray-500 uppercase">Suites</p>
+                    </div>
+                    <div>
+                        <p class="font-serif text-2xl text-onyx-gold">2026</p>
+                        <p class="text-xs text-gray-500 uppercase">Handover</p>
+                    </div>
+                </div>
+                <a href="property-details.html" class="inline-block border border-white text-white px-8 py-3 uppercase text-xs tracking-widest hover:bg-white hover:text-black transition">View Residence</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-onyx-black">
+        <div class="max-w-[1400px] mx-auto text-center">
+            <h2 class="font-serif text-4xl text-white mb-16 reveal">The Onyx Standard</h2>
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="p-8 border border-white/5 hover:border-onyx-gold transition duration-500 group reveal">
+                    <i class="fa-solid fa-gem text-4xl text-gray-600 group-hover:text-onyx-gold mb-6 transition"></i>
+                    <h3 class="font-serif text-xl text-white mb-4">Unmatched Quality</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">We only list properties that pass our stringent 50-point structural and aesthetic inspection.</p>
+                </div>
+                <div class="p-8 border border-white/5 hover:border-onyx-gold transition duration-500 group reveal" style="transition-delay: 100ms;">
+                    <i class="fa-solid fa-user-shield text-4xl text-gray-600 group-hover:text-onyx-gold mb-6 transition"></i>
+                    <h3 class="font-serif text-xl text-white mb-4">Privacy First</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Discreet transactions for high-profile clients. Your identity and data are protected.</p>
+                </div>
+                <div class="p-8 border border-white/5 hover:border-onyx-gold transition duration-500 group reveal" style="transition-delay: 200ms;">
+                    <i class="fa-solid fa-file-signature text-4xl text-gray-600 group-hover:text-onyx-gold mb-6 transition"></i>
+                    <h3 class="font-serif text-xl text-white mb-4">Seamless Legal</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Our in-house legal team handles mutation, registration, and tax clearance effortlessly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="relative py-32 px-6 bg-fixed bg-center bg-cover" style="background-image: url('https://images.unsplash.com/photo-1558036117-15d82a90b9b1?q=80&w=2000');">
+        <div class="absolute inset-0 bg-black/70"></div>
+        <div class="relative z-10 max-w-[800px] mx-auto text-center">
+            <div class="w-20 h-20 rounded-full border border-white/30 flex items-center justify-center mx-auto mb-8 animate-pulse">
+                <i class="fa-solid fa-vr-cardboard text-3xl text-white"></i>
+            </div>
+            <h2 class="font-serif text-4xl md:text-6xl text-white mb-6">Virtual Walkthroughs</h2>
+            <p class="text-gray-300 text-lg font-light mb-10">Experience your future home from anywhere in the world with our immersive Matterport 3D tours.</p>
+            <a href="new-projects.html" class="bg-onyx-gold text-black px-10 py-4 font-bold uppercase tracking-widest hover:bg-white transition">Start Tour</a>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-onyx-charcoal">
+        <div class="max-w-[1400px] mx-auto">
+            <div class="flex justify-between items-end mb-12">
+                <h2 class="font-serif text-3xl text-white">Client Voices</h2>
+                <div class="flex gap-2">
+                    <button class="w-10 h-10 border border-white/20 text-white hover:bg-onyx-gold hover:border-onyx-gold hover:text-black transition"><i class="fa-solid fa-arrow-left"></i></button>
+                    <button class="w-10 h-10 border border-white/20 text-white hover:bg-onyx-gold hover:border-onyx-gold hover:text-black transition"><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-onyx-black p-10 border border-white/5 relative reveal">
+                    <i class="fa-solid fa-quote-right absolute top-6 right-6 text-4xl text-white/5"></i>
+                    <p class="text-gray-400 italic mb-6 leading-loose">"Onyx Realty found me a buyer for my Gulshan plot in record time. Their valuation was spot on, and the closing was incredibly smooth."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-gray-700 rounded-full overflow-hidden">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" class="w-full h-full object-cover grayscale">
+                        </div>
+                        <div>
+                            <h4 class="font-serif text-white text-lg">Mr. Arfan Ahmed</h4>
+                            <p class="text-xs text-onyx-gold uppercase">Landowner</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-onyx-black p-10 border border-white/5 relative reveal" style="transition-delay: 100ms;">
+                    <i class="fa-solid fa-quote-right absolute top-6 right-6 text-4xl text-white/5"></i>
+                    <p class="text-gray-400 italic mb-6 leading-loose">"The level of professionalism is unmatched in Dhaka. They showed me only the properties that fit my specific criteria."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-gray-700 rounded-full overflow-hidden">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" class="w-full h-full object-cover grayscale">
+                        </div>
+                        <div>
+                            <h4 class="font-serif text-white text-lg">Ms. Rehnuma</h4>
+                            <p class="text-xs text-onyx-gold uppercase">Penthouse Buyer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 px-6 bg-black border-y border-white/5">
+        <div class="max-w-[1400px] mx-auto text-center">
+            <p class="text-xs text-gray-600 uppercase tracking-[0.3em] mb-10">Trusted By</p>
+            <div class="flex flex-wrap justify-center gap-12 md:gap-24 opacity-30 grayscale hover:grayscale-0 transition-all duration-500">
+                <i class="fa-brands fa-cc-visa text-5xl text-white hover:text-onyx-gold transition"></i>
+                <i class="fa-brands fa-aws text-5xl text-white hover:text-onyx-gold transition"></i>
+                <i class="fa-brands fa-google text-5xl text-white hover:text-onyx-gold transition"></i>
+                <i class="fa-brands fa-apple text-5xl text-white hover:text-onyx-gold transition"></i>
+                <i class="fa-solid fa-building-columns text-5xl text-white hover:text-onyx-gold transition"></i>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-onyx-black text-center">
+        <div class="max-w-[600px] mx-auto reveal">
+            <h2 class="font-serif text-3xl text-white mb-4">Private Listings</h2>
+            <p class="text-gray-500 mb-8">Join our elite circle. Receive off-market opportunities before they go public.</p>
+            <form class="flex flex-col md:flex-row gap-0 border border-white/20 p-1">
+                <input type="email" placeholder="ENTER YOUR EMAIL" class="flex-1 bg-transparent px-6 py-4 text-white outline-none placeholder-gray-600">
+                <button class="bg-white text-black px-8 py-4 font-bold uppercase text-xs tracking-widest hover:bg-onyx-gold transition">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-black text-white pt-24 pb-12 border-t border-white/10">
+        <div class="max-w-[1400px] mx-auto px-6 grid md:grid-cols-4 gap-12 mb-16">
+            <div>
+                <a href="#" class="flex items-center gap-2 mb-6">
+                    <div class="w-8 h-8 border border-onyx-gold flex items-center justify-center rotate-45">
+                        <span class="-rotate-45 font-serif font-bold text-onyx-gold">O</span>
+                    </div>
+                    <span class="font-serif text-2xl font-bold tracking-widest">ONYX</span>
+                </a>
+                <p class="text-gray-500 text-sm leading-relaxed mb-6">
+                    Setting the gold standard for real estate in Bangladesh. We deal in properties that define status and legacy.
+                </p>
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 bg-white/5 flex items-center justify-center text-gray-400 hover:bg-onyx-gold hover:text-black transition"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 bg-white/5 flex items-center justify-center text-gray-400 hover:bg-onyx-gold hover:text-black transition"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 bg-white/5 flex items-center justify-center text-gray-400 hover:bg-onyx-gold hover:text-black transition"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-serif text-lg mb-6 text-onyx-gold">Navigate</h4>
+                <ul class="space-y-3 text-sm text-gray-500">
+                    <li><a href="properties.html" class="hover:text-white transition">Buy Property</a></li>
+                    <li><a href="sell-land.html" class="hover:text-white transition">Sell Property</a></li>
+                    <li><a href="new-projects.html" class="hover:text-white transition">New Projects</a></li>
+                    <li><a href="interior-studio.html" class="hover:text-white transition">Interior Studio</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-serif text-lg mb-6 text-onyx-gold">Legal</h4>
+                <ul class="space-y-3 text-sm text-gray-500">
+                    <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-white transition">Terms of Service</a></li>
+                    <li><a href="#" class="hover:text-white transition">Disclaimers</a></li>
+                    <li><a href="#" class="hover:text-white transition">Sitemap</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-serif text-lg mb-6 text-onyx-gold">Contact</h4>
+                <ul class="space-y-4 text-sm text-gray-500">
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-location-dot mt-1 text-onyx-gold"></i> Level 10, Onyx Tower, Gulshan 1, Dhaka-1212</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-phone text-onyx-gold"></i> +880 1711-000-000</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-envelope text-onyx-gold"></i> concierge@onyx.bd</li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-white/5 pt-8 text-center text-xs text-gray-600 uppercase tracking-widest">
+            &copy; 2026 Onyx Realty. All rights reserved. Designed for Luxury.
+        </div>
+    </footer>
+
+    <script>
+        // 1. PRELOADER
+        window.addEventListener('load', () => {
+            const preloader = document.getElementById('preloader');
+            setTimeout(() => {
+                preloader.style.opacity = '0';
+                setTimeout(() => {
+                    preloader.style.display = 'none';
+                }, 500);
+            }, 1500); // 1.5 seconds delay for effect
+        });
+
+        // 2. STICKY NAVBAR CHANGE ON SCROLL
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-black/90', 'backdrop-blur-md', 'shadow-lg', 'py-4');
+                nav.classList.remove('bg-transparent', 'py-6');
+            } else {
+                nav.classList.remove('bg-black/90', 'backdrop-blur-md', 'shadow-lg', 'py-4');
+                nav.classList.add('bg-transparent', 'py-6');
+            }
+        });
+
+        // 3. REVEAL ANIMATIONS
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // 4. NUMBER COUNTER ANIMATION
+        const counters = document.querySelectorAll('.counter');
+        const speed = 200;
+
+        const countObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    const counter = entry.target;
+                    const updateCount = () => {
+                        const target = +counter.getAttribute('data-target');
+                        const count = +counter.innerText;
+                        const inc = target / speed;
+
+                        if(count < target) {
+                            counter.innerText = Math.ceil(count + inc);
+                            setTimeout(updateCount, 20);
+                        } else {
+                            counter.innerText = target;
+                        }
+                    };
+                    updateCount();
+                    countObserver.unobserve(counter);
+                }
+            });
+        });
+
+        counters.forEach(counter => countObserver.observe(counter));
+
+        // 5. MOBILE MENU TOGGLE
+        function toggleMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('translate-x-full');
+        }
+    </script>
+
+</body>
+</html>
